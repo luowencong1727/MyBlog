@@ -21,6 +21,7 @@ const posts = (await getCollection("blog")).sort(
 );
 
 const currentPath = Astro.url.pathname.replace(/\/+$/, "") || "/";
+const showDirectory = !["/blog", "/projects", "/about"].includes(currentPath);
 
 const navigation = [
     { id: "home", number: "01", label: "Home", href: "/" },
@@ -77,7 +78,8 @@ const navigation = [
                 </div>
             </header>
 
-            <div class="site-frame">
+            <div class:list={["site-frame", { "site-frame--centered": !showDirectory }]}>
+                {showDirectory && (
                 <aside class="content-directory" aria-label="网站内容目录">
                     <div class="directory-heading">
                         <span>DOCUMENT MAP</span>
@@ -190,6 +192,7 @@ const navigation = [
                         <p>点击分类展开目录，选择文章进入阅读。</p>
                     </div>
                 </aside>
+                )}
 
                 <main class="main-shell">
                     <div class="content-wrap">

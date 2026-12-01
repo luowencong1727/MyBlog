@@ -202,6 +202,10 @@ summary:focus-visible {
     min-height: calc(100vh - var(--header-height));
 }
 
+.site-frame--centered {
+    grid-template-columns: minmax(0, 1fr);
+}
+
 .content-directory {
     position: sticky;
     top: var(--header-height);
