@@ -1,12 +1,14 @@
 :root {
-    --white: #ffffff;
-    --paper: #f5f5f3;
-    --paper-deep: #ececea;
-    --ink: #111111;
-    --muted: #666666;
-    --muted-light: #8a8a86;
-    --line: #ddddda;
-    --line-strong: #c5c5c0;
+    --white: #fbfcfd;
+    --paper: #eef3f6;
+    --paper-deep: #dce8ee;
+    --ink: #172b38;
+    --muted: #526a78;
+    --muted-light: #627985;
+    --line: #dce6eb;
+    --line-strong: #c4d5dd;
+    --accent: #245d78;
+    --accent-soft: #e3eff3;
     --sidebar-width: 320px;
     --header-height: 84px;
     --sans:
@@ -93,8 +95,10 @@ summary:focus-visible {
     height: 42px;
     flex: 0 0 auto;
     place-items: center;
-    border: 1.5px solid var(--ink);
+    border: 1px solid var(--accent);
     border-radius: 50%;
+    background: var(--accent);
+    color: var(--white);
     font-family: var(--mono);
     font-size: 13px;
     font-weight: 700;
@@ -162,7 +166,7 @@ summary:focus-visible {
 
 .top-nav a:hover,
 .top-nav a.is-active {
-    color: var(--ink);
+    color: var(--accent);
 }
 
 .top-nav a.is-active::after {
@@ -170,8 +174,8 @@ summary:focus-visible {
     right: 0;
     bottom: 0;
     left: 0;
-    height: 3px;
-    background: var(--ink);
+    height: 2px;
+    background: var(--accent);
     content: "";
 }
 
@@ -191,7 +195,7 @@ summary:focus-visible {
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: var(--ink);
+    background: var(--accent);
     box-shadow: 0 0 0 4px var(--paper-deep);
 }
 
@@ -330,7 +334,7 @@ summary:focus-visible {
 .directory-overview.is-current,
 .directory-entry.is-current {
     background: var(--paper-deep);
-    color: var(--ink);
+    color: var(--accent);
     font-weight: 650;
 }
 
@@ -408,7 +412,7 @@ summary:focus-visible {
 .page-kicker::before {
     width: 46px;
     height: 1px;
-    background: var(--ink);
+    background: var(--accent);
     content: "";
 }
 
@@ -429,13 +433,14 @@ summary:focus-visible {
 
 .home-hero h1 span {
     display: block;
+    color: var(--accent);
 }
 
 .home-intro {
     width: 100%;
     max-width: 780px;
     margin: 0;
-    color: #3f3f3f;
+    color: #38515f;
     font-size: clamp(18px, 1.35vw, 21px);
     letter-spacing: 0.005em;
     line-height: 1.85;
@@ -456,9 +461,9 @@ summary:focus-visible {
     gap: 36px;
     min-width: 222px;
     padding: 16px 18px 16px 21px;
-    border: 1px solid var(--ink);
-    border-radius: 4px;
-    background: var(--ink);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    background: var(--accent);
     color: var(--white) !important;
     font-family: var(--mono);
     font-size: 14px;
@@ -483,7 +488,7 @@ summary:focus-visible {
 .primary-action:hover {
     transform: translateY(-2px);
     background: var(--white);
-    color: var(--ink) !important;
+    color: var(--accent) !important;
 }
 
 .home-facts {
@@ -599,7 +604,7 @@ summary:focus-visible {
     right: 27px;
     left: 27px;
     height: 3px;
-    background: var(--ink);
+    background: var(--accent);
     content: "";
     opacity: 0;
     transform: scaleX(0.45);
@@ -611,8 +616,8 @@ summary:focus-visible {
 
 a.post-card:hover {
     z-index: 1;
-    border-color: var(--ink);
-    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.09);
+    border-color: #8eafbD;
+    box-shadow: 0 20px 48px rgba(34, 72, 91, 0.1);
     transform: translateY(-5px);
 }
 
@@ -623,7 +628,7 @@ a.post-card:hover::before {
 
 .post-card--empty {
     border-style: dashed;
-    background: #f8f8f6;
+    background: #f2f7f9;
 }
 
 .post-card--empty::before {
@@ -650,7 +655,8 @@ a.post-card:hover::before {
     padding: 5px 9px;
     border: 1px solid var(--line);
     border-radius: 999px;
-    color: var(--muted);
+    background: var(--accent-soft);
+    color: var(--accent);
     text-overflow: ellipsis;
     text-transform: uppercase;
     white-space: nowrap;
@@ -704,7 +710,7 @@ a.post-card:hover .card-arrow {
 }
 
 .post-card--empty .card-copy h3 {
-    color: #777772;
+    color: #526a78;
 }
 
 .slot-mark {
@@ -721,6 +727,8 @@ a.post-card:hover .card-arrow {
 .page-header {
     max-width: 1040px;
     margin: 10px auto 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--line-strong);
 }
 
 .page-header h1 {
@@ -735,7 +743,7 @@ a.post-card:hover .card-arrow {
 .page-lede {
     max-width: 760px;
     margin: 0;
-    color: #444444;
+    color: #38515f;
     font-size: clamp(17px, 1.35vw, 20px);
     line-height: 1.85;
 }
@@ -763,8 +771,8 @@ a.post-card:hover .card-arrow {
 }
 
 .archive-card:hover {
-    border-color: var(--ink);
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.07);
+    border-color: #8eafbd;
+    box-shadow: 0 16px 36px rgba(34, 72, 91, 0.09);
     transform: translateY(-3px);
 }
 
@@ -790,6 +798,8 @@ a.post-card:hover .card-arrow {
     padding: 4px 8px;
     border: 1px solid var(--line);
     border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
     text-transform: uppercase;
 }
 
@@ -830,7 +840,7 @@ a.post-card:hover .card-arrow {
     padding: 64px 32px;
     border: 1px dashed var(--line-strong);
     border-radius: 20px;
-    background: #f8f8f6;
+    background: #f2f7f9;
     text-align: center;
 }
 
@@ -839,7 +849,7 @@ a.post-card:hover .card-arrow {
 }
 
 .empty-panel-code {
-    color: var(--muted);
+    color: var(--accent);
     font-family: var(--mono);
     font-size: 12px;
     letter-spacing: 0.1em;
@@ -888,7 +898,7 @@ a.post-card:hover .card-arrow {
 
 .about-copy p {
     margin: 0 0 20px;
-    color: #383838;
+    color: #304b59;
     font-size: 18px;
     line-height: 1.95;
 }
@@ -899,8 +909,9 @@ a.post-card:hover .card-arrow {
     margin: 0;
     padding: 24px;
     border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
     border-radius: 16px;
-    background: #f8f8f6;
+    background: #f2f7f9;
 }
 
 .about-facts div {
