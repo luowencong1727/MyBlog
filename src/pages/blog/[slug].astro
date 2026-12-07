@@ -48,3 +48,10 @@ const dateLabel = post.data.date.toLocaleDateString("zh-CN", {
         </div>
     </article>
 </Layout>
+
+<script>
+    document.querySelectorAll<HTMLAnchorElement>(".article-prose a[href]").forEach((link) => {
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+    });
+</script>
