@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 380" stroke="#213362" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" fill="none">
+    <defs>
+        <pattern id="shade" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+            <path d="M0 0v6" stroke-width="2" stroke="#526fb4"/>
+        </pattern>
+        <path id="glint" d="M0-13Q2-2 10 0 2 2 0 13-2 2-10 0-2-2 0-13Z" fill="#ffcf44" stroke-width="2.5"/>
+        <style>
+            .line {stroke:#213362}
+            @media (prefers-color-scheme:dark) {.line {stroke:#c6d4ff} .shadow {opacity:.26}}
+        </style>
+    </defs>
+    <g class="shadow" stroke="none">
+        <path fill="#dce4fc" d="M22 292q5-7 89-18l120-38 173 13q81 8-7 25l-42 9q113 18 8 31l-161 15-14 14-155-26 32-12q-64-2-43-13Z"/>
+        <path fill="url(#shade)" d="m98 277 132-24 179 5-180 34-16 31-89-6z"/>
+    </g>
+    <path class="line" stroke-width="2" d="m28 298 23 3m-38-7 7 2m340-20 71-11m-177 67 27-4m9-1 44-6"/>
+    <!-- A succulent growing behind the computer -->
+    <g stroke-width="3">
+        <path fill="#7195dc" d="M377 207q-4-47 40-68 9 33-40 68Z"/>
+        <path fill="#99b6fc" d="M376 208q-37-17-38-55 33 10 38 55Z"/>
+        <path fill="#becffd" d="M377 193q-26-39 1-77 21 26-1 77Z"/>
+        <path fill="#5278c7" d="M377 211q21-38 61-34-19 32-61 34Z"/>
+        <path d="m377 216-1-76m2 64q14-32 28-47m-28 54 41-24m-44 23-23-38" stroke-width="2"/>
+        <path fill="#ffd053" d="m348 208 56-2-8 48q-19 9-41 2Z"/>
+        <path fill="#ffecac" d="M343 202q28 5 65-2v13q-29 7-65 2Z"/>
+        <path stroke-width="2" d="m357 222 4 26m31-27-3 15m-24 15h6"/>
+    </g>
+    <!-- Curved CRT shell and cooling slots -->
+    <path fill="#a2b8ef" d="m127 243 203-18-4 29-61 21-133-12Z"/>
+    <path fill="#f6f6ee" d="m130 247 136 12-1 16q-61-4-133-12Z"/>
+    <path fill="#c1d2ff" d="M127 70q57-14 74-14L327 70q13 2 14 17l-2 150q-1 9-12 13l-60 16Z"/>
+    <path fill="url(#shade)" stroke="none" d="m278 89 59-13-2 163-58 18Z"/>
+    <path fill="#eef2ff" d="M126 70q46-12 73-14 62 5 128 14 7 1 10 6l-67 14Z"/>
+    <path fill="#fffdf5" stroke-width="4" d="M113 83q0-16 18-14l133 13q15 2 15 17l-2 153q-1 16-15 14l-138-13q-14-1-14-15Z"/>
+    <path d="m295 105 1 32m7-34v31m8-33v31m7-32v29m7-30v28m-32 101 2 17m7-19 1 17m7-20 1 17m7-19v15m7-17v15" stroke-width="4"/>
+    <path stroke-width="2" d="m291 153-1 43m37-44-1 42M120 227l-1 13 16 2m-3-164 38 4m45-17 39 4"/>
+    <!-- Terminal -->
+    <path fill="#afc4f7" d="M132 99q1-9 11-8l105 10q12 2 12 12l-2 79q-1 11-12 11l-106-10q-11-1-11-14Z"/>
+    <path fill="#283e83" stroke-width="4" d="M142 112q2-13 15-11l80 8q14 2 14 17l-2 51q0 17-16 16l-81-8q-14-2-13-17Z"/>
+    <path stroke="#4866b7" stroke-width="2" d="m149 166 1-47q1-10 16-9l59 5m-69 60 74 8q9 0 10-11"/>
+    <path stroke="#fffef4" stroke-width="6" d="m169 131 16 15-17 10"/>
+    <path stroke="#ffda65" stroke-width="6" d="m195 160 22 2"/>
+    <path stroke="#fffdf5" stroke-width="2.3" d="m225 130 6-7m-1 13 6-7"/>
+    <path stroke-width="6" d="m201 231 51 5"/>
+    <path stroke-width="2" d="m235 243 12 1"/>
+    <path fill="#ffda65" stroke-width="2.5" d="m151 210 4 8 9 2-7 6 1 9-9-5-9 3 3-9-6-7 10 1Z"/>
+    <!-- Keyboard and cord -->
+    <path class="line" d="M290 268c25-2 21 25 61 12s57 9 30 13"/>
+    <path fill="#c3d5ff" d="m71 305 76-24 155 10-1 11-98 36-132-19Z"/>
+    <path fill="#fffdf4" d="m71 305 77-34 154 20-99 34Z"/>
+    <path d="m203 325v12m-113-24 91 13" stroke-width="2"/>
+    <path stroke-width="5" stroke-dasharray="6 6" d="m146 279 122 15m-138-9 119 15m-134-9 116 15m-128-8 25 4m69 9 18 2"/>
+    <path stroke-width="5" d="m140 303 45 6"/>
+    <path fill="#a8bff5" d="M319 301q23-23 56-13 13 6 8 14-17 18-54 14-22-4-10-15Z"/>
+    <path fill="#fffdf4" d="M319 301q26-27 57-14 11 6-10 14-42 15-47 0Z"/>
+    <path stroke-width="2.5" d="M342 288q13 1 20 15m-7-9 15-6"/>
+    <!-- A mug of coffee -->
+    <path fill="#ffe99a" d="M57 231c-47-24-49 38 4 32l-1-10c-28 2-31-28-2-11Z"/>
+    <path fill="#ffcf4b" d="m51 224 65-2-6 53q-2 13-25 13-26 0-28-12Z"/>
+    <ellipse cx="83" cy="223" rx="32" ry="8" fill="#fff4cf"/>
+    <path fill="#684333" stroke-width="2" d="M59 227q22-10 48-1-24 9-48 1Z"/>
+    <path d="M66 243l3 24" stroke="#fff3bb" stroke-width="4"/>
+    <path d="M79 254q9 11 17-1m-17-7v1m16-2v1" stroke-width="3.6"/>
+    <path class="line" stroke-width="2.7" d="M75 206c9-13-20-17-5-37m18 35c12-11-13-15-2-28"/>
+    <use href="#glint" transform="translate(56 100) scale(1.4)"/>
+    <use href="#glint" transform="translate(89 124) scale(.76)"/>
+    <use href="#glint" transform="translate(376 69) scale(1.25)"/>
+    <path class="line" d="m88 52-15-8m29-5-6-14m22 13 2-14m207 25 8-12m5 20 15-7M39 192l-9-6m13-4-5-10"/>
+    <path stroke="#ecac20" stroke-width="4" d="m405 92 9 1m-5-5-1 10M76 146h1m220-112h1"/>
+</svg>
