@@ -372,24 +372,6 @@ h1, h2, h3, p, dl, dd {
     text-wrap: pretty;
 }
 
-.primary-action {
-    display: inline-flex;
-    align-items: center;
-    gap: 22px;
-    margin-top: 30px;
-    padding: 12px 22px;
-    min-height: 48px;
-    border-radius: 999px;
-    background: var(--accent);
-    color: var(--page);
-    font-weight: 600;
-}
-
-.primary-action:hover {
-    color: var(--page);
-    background: var(--ink);
-}
-
 /* Recent posts and archive */
 .section-heading,
 .archive-link,
@@ -814,10 +796,6 @@ h1, h2, h3, p, dl, dd {
         line-height: 1.85;
     }
 
-    .primary-action {
-        margin-top: 22px;
-    }
-
     .desk-sketch {
         max-width: 290px;
         width: 74%;
@@ -877,13 +855,8 @@ h1, h2, h3, p, dl, dd {
         transition: color 140ms ease, background-color 140ms ease;
     }
 
-    .primary-action svg,
     .archive-arrow {
         transition: transform 160ms ease;
-    }
-
-    .primary-action:hover svg {
-        transform: translateX(3px);
     }
 
     .archive-card:hover .archive-arrow {
